@@ -1,36 +1,36 @@
 # ---------------------------------------------------------------
-- Name: Akshit Kirula
-- Roll No: 2501660011
+- Name: kamaldeep panda 
+- Roll No: 2501660006
 - Course: BCA
 - Semester: 1st
 - Subject: Problem Solving with Python
 - Assignment: Unit-1 Mini Project
 - Title: Library Inventory & Borrowing System
-- Date: 18-11-2025
+- Date: 24-11-2025
 # ---------------------------------------------------------------
 
 # OUTPUT
 
 1. Add & View Books
 
-   ![](./Assets/add_books.png)
+   ![](./output/add_books.png)
 
 2. Search Books
 
-   ![](./Assets/view_search.png)
+   ![](./output/view_search.png)
 
 3. Borrow Books
 
-   ![](./Assets/borrow.png)
+   ![](./output/borrow.png)
 
 4. Return Books
 
-   ![](./Assets/return.png)
+   ![](./output/return.png)
 
 
 4. books.csv (Auto Saved)
 
-   ![](./Assets/book_csv_file.png)
+   ![](./output/book_csv_file.png)
 
 
 # Library Inventory & Borrowing System
@@ -64,5 +64,5 @@ This ensures your library database is never lost.
 ## How to Run
 1. Install Python on your system  
 2. Save the script as `library_manager.py`  
-3. Run the program using:
+   
 
